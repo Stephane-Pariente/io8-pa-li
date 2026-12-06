@@ -1,0 +1,57 @@
+@li_triesenberg|47.0|9.4|li|Triesenberg
+Alpenhotel Malbun|h|||Im Malbun 11|9497||sj|1lt|o
+Berggasthaus Sücka|h|||Steg 41|9497||wb|19v|o
+Haus Schönberg|h|||Im Malbun 17|9497||sh|1ly|o
+Hotel Falknerei Galina|h|||Im Malbun 20|9497||se|1lu|o
+Hotel Gorfion|h|||Stubistrasse 8|9497||s5|1m0|o
+Hotel Kulm|h|||Schlossstrasse 3|9497||wv|13o|o
+Hotel Oberland|h|||Bergstrasse 25|9497||wo|14c|o
+Hotel Turna Malbun|h|||Im Malbun 55|9497||s3|1mk|o
+JUFA Hotel Malbun|h|||Malbunstrasse 60|9497||t6|1ky|o
+Chalet (nom non renseigné)|ch|||Gafleistrasse 68|9497||12t|141|mo
+Chalet (nom non renseigné)|ch|||Färchaneggweg 60|9497||10v|16s|mo
+Chalet (nom non renseigné)|ch|||Winchelweg 11|9497||117|168|mo
+Chalet (nom non renseigné)|ch|||Vordersilumstrasse 37|9497||zb|17d|mo
+Chalet (nom non renseigné)|ch|||Guflinastrasse 42|9497||zm|151|mo
+Chalet (nom non renseigné)|ch|||Guflinastrasse 22|9497||yn|15v|mo
+Chalet (nom non renseigné)|ch|||Gnalpstrasse 6|9497||xm|16u|mo
+Chalet (nom non renseigné)|ch|||Bergstrasse 175|9497||xj|155|mo
+Chalet (nom non renseigné)|ch|||Vordersilumstrasse 15|9497||zu|171|mo
+Chalet (nom non renseigné)|ch|||Riedstrasse 12|9497||up|169|mo
+Chalet (nom non renseigné)|ch|||Gädamistrasse 8|9497||yp|155|mo
+Chalet (nom non renseigné)|ch|||Undersilumstrasse 5|9497||10d|162|mo
+Chalet (nom non renseigné)|ch|||Parmezgstrasse 17|9497||wa|171|mo
+Triesenberg|ap|||Sütigerwisstrasse 26|9497||uj|14j|mo
+@li_vaduz|47.0|9.4|li|Vaduz
+b-smart Hotel Vaduzerhof|h||35|Städtle 3|9490||138|xt|o
+Hotel Engel|h||||||133|y3|o
+Hotel-Gasthof Löwen|h|4||Herrengasse 35|9490||13n|x0|o
+Landhaus am Giessen|h|||Zollstrasse 16|9490||10x|xf|o
+Park-Hotel Sonnenhof|h||||||14v|ya|o
+Residence Hotel|h|||Städtle 23|9490||12w|y4|o
+@li_triesen|46.9|9.4|li|Triesen
+Hotel Meierhof|h||43|Meierhofstrasse 15|9495||1pt|zs|o
+Hotel Schlosswald|h||33|Eichholzweg 6|9495||1pp|102|o
+Hotel Schatzmann|h||29|Landstrasse 80|9495||1om|yb|o
+Hotel Garni Säga|h|||Alte Landstrasse 17|9495||1ge|yh|o
+Ferienwohnung Bächlegatter|ap||1|Landstrasse 334|9495||1kf|ym|mo
+@li_schaan|47.0|9.4|li|Schaan
+Jugendherberge Schaan-Vaduz|ah||32|Under Rüttigass 6|9494||17l|th|o
+Kloster|h||||||1ad|xc|o
+b_smart motel Schaan|mo|||Undera Forst 16|9494||1dk|x0|o
+@li_schellenberg|47.1|9.4|li|Schellenberg
+Hotel Restaurant Krone|h|||Dorf 36|9488||10i|14u|o
+Casa Ferdinand|ap||||||12i|17z|mo
+@li_gamprinbendern|47.1|9.4|li|Gamprin-Bendern
+Gasthof zum Deutschen Rhein|mh|||Im Schwibboga 11|9487||us|st|o
+b_smart hotel|h|||Selemad 12|9487||t9|se|o
+@li_ruggell|47.1|9.4|li|Ruggell
+Hotel Kommod|h|||Industriering 14|9491||15a|zn|o
+Landgasthof Rössle|h|||Rössleplatz 1|9491||13x|yl|o
+@li_nendeln|47.0|9.4|li|Nendeln
+Hotel Restaurant Weinstube|h|||Churer Strasse 10|9485||1jj|13z|o
+Uli Mariss Hütte|ch||||||1ha|1a8|mo
+@li_eschen|47.1|9.4|li|Eschen
+Fernsicht Bed & Breakfast|mh|||Widengasse 5|9492||v4|wk|o
+@li_balzers|46.9|9.3|li|Balzers
+Haus Gutenberg|mh|||Burgweg 8|9496||19g|1jc|o

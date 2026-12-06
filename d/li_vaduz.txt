@@ -1,0 +1,7 @@
+@li_vaduz|47.0|9.4|li|Vaduz
+b-smart Hotel Vaduzerhof|h||35|Städtle 3|9490||138|xt|o
+Hotel Engel|h||||||133|y3|o
+Hotel-Gasthof Löwen|h|4||Herrengasse 35|9490||13n|x0|o
+Landhaus am Giessen|h|||Zollstrasse 16|9490||10x|xf|o
+Park-Hotel Sonnenhof|h||||||14v|ya|o
+Residence Hotel|h|||Städtle 23|9490||12w|y4|o

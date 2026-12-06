@@ -1,0 +1,6 @@
+@li_triesen|46.9|9.4|li|Triesen
+Hotel Meierhof|h||43|Meierhofstrasse 15|9495||1pt|zs|o
+Hotel Schlosswald|h||33|Eichholzweg 6|9495||1pp|102|o
+Hotel Schatzmann|h||29|Landstrasse 80|9495||1om|yb|o
+Hotel Garni Säga|h|||Alte Landstrasse 17|9495||1ge|yh|o
+Ferienwohnung Bächlegatter|ap||1|Landstrasse 334|9495||1kf|ym|mo

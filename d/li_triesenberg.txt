@@ -1,0 +1,24 @@
+@li_triesenberg|47.0|9.4|li|Triesenberg
+Alpenhotel Malbun|h|||Im Malbun 11|9497||sj|1lt|o
+Berggasthaus Sücka|h|||Steg 41|9497||wb|19v|o
+Haus Schönberg|h|||Im Malbun 17|9497||sh|1ly|o
+Hotel Falknerei Galina|h|||Im Malbun 20|9497||se|1lu|o
+Hotel Gorfion|h|||Stubistrasse 8|9497||s5|1m0|o
+Hotel Kulm|h|||Schlossstrasse 3|9497||wv|13o|o
+Hotel Oberland|h|||Bergstrasse 25|9497||wo|14c|o
+Hotel Turna Malbun|h|||Im Malbun 55|9497||s3|1mk|o
+JUFA Hotel Malbun|h|||Malbunstrasse 60|9497||t6|1ky|o
+Chalet (nom non renseigné)|ch|||Gafleistrasse 68|9497||12t|141|mo
+Chalet (nom non renseigné)|ch|||Färchaneggweg 60|9497||10v|16s|mo
+Chalet (nom non renseigné)|ch|||Winchelweg 11|9497||117|168|mo
+Chalet (nom non renseigné)|ch|||Vordersilumstrasse 37|9497||zb|17d|mo
+Chalet (nom non renseigné)|ch|||Guflinastrasse 42|9497||zm|151|mo
+Chalet (nom non renseigné)|ch|||Guflinastrasse 22|9497||yn|15v|mo
+Chalet (nom non renseigné)|ch|||Gnalpstrasse 6|9497||xm|16u|mo
+Chalet (nom non renseigné)|ch|||Bergstrasse 175|9497||xj|155|mo
+Chalet (nom non renseigné)|ch|||Vordersilumstrasse 15|9497||zu|171|mo
+Chalet (nom non renseigné)|ch|||Riedstrasse 12|9497||up|169|mo
+Chalet (nom non renseigné)|ch|||Gädamistrasse 8|9497||yp|155|mo
+Chalet (nom non renseigné)|ch|||Undersilumstrasse 5|9497||10d|162|mo
+Chalet (nom non renseigné)|ch|||Parmezgstrasse 17|9497||wa|171|mo
+Triesenberg|ap|||Sütigerwisstrasse 26|9497||uj|14j|mo
